@@ -2,7 +2,7 @@
 function gazouChange() {
 
 
-  document.getElementById("gazou").src = "JOSAI3";
+  document.getElementById("gazou").src = "JOSAI1.JPG";
 
   
   setTimeout("mes()", 3000);
@@ -11,6 +11,6 @@ function gazouChange() {
 function mes() {
 
  
-  document.getElementById("gazou").src = "JOSAI4";
+  document.getElementById("gazou").src = "JOSAI4.JPG";
 
 }
