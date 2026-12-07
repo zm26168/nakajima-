@@ -1,5 +1,5 @@
 function imgchange13() {
-    document.getElementById('logo13').src = './image/JOSAI4.JPG';
+    document.getElementById('logo13').src = './image/JOSAI4.jpg';
 }
 
 function imgchange13_back() {
